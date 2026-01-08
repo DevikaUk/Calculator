@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="index.css" rel="stylesheet"/>
+    <script src="index.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="calculator">
+             <textarea class="input input-result"></textarea>
+            <div class="buttons">
+                <button class="string-op" onclick="clearInput()" id="AC" style="background-color: rgb(169, 162, 162);">AC</button>
+                <button class="string-op" id="delete" onclick="deleteInput()" style="background-color: rgb(169, 162, 162);">DEL</button>
+                <button id="percent" class="string-op" onclick="appendValue('%')" style="background-color: rgb(169, 162, 162);">%</button>
+                <button id="div"  onclick="appendValue('/')" style="background-color: red;">/</button>
+
+                <button class="string-op" id="seven" onclick="appendValue('7')">7</button>
+                <button class="string-op" id="eight" onclick="appendValue('8')">8</button>
+                <button class="string-op" id="nine" onclick="appendValue('9')">9</button>
+                <button class="string-op" onclick="appendValue('*')" id="mul" style="background-color: red;">*</button>
+
+                <button class="string-op" id="four" onclick="appendValue('4')">4</button>
+                <button class="string-op" id="five" onclick="appendValue('5')">5</button>
+                <button class="string-op" id="six" onclick="appendValue('6')">6</button>
+                <button  id="minus" onclick="appendValue('-')" style="background-color: red;">-</button>
+
+                <button class="string-op" id="one" onclick="appendValue('1')">1</button>
+                <button class="string-op" id="two" onclick="appendValue('2')">2</button>
+                <button class="string-op" id="three" onclick="appendValue('3')">3</button>
+                <button id="plus" class="string-op" onclick="appendValue('+')" style="background-color: red;">+</button>
+
+                <button class="string-op" id="zero" onclick="appendValue('0')">0</button>
+                <button id="dot" class="string-op" onclick="appendValue('.')">.</button>
+                <button id="eq" class="string-op" onclick="calculate()" style="background-color: red;">=</button>
+            </div>
+        </div>
+           <button onclick="toggleMode()" id="modeBtn" style="margin-top:10px;">
+    Mode: Math
+</button>
+    </div>
+ 
+
+    
+</body>
+</html>

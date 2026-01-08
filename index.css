@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+.calculator{
+    width: min(90vw,300px);
+    aspect-ratio: 9/16 ;
+    background-color: rgb(139, 130, 138);
+    padding: 10px;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    aspect-ratio: 9/16;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.32);
+    padding-bottom: 30px;
+    gap:6px
+}
+
+.input{
+    width:100%;
+    height: 35%;
+    background-color: rgb(148, 139, 147);
+    border: none;
+    border-radius: 35px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.263);
+    font-size: 2rem;
+    color: rgb(74, 72, 72);
+    text-wrap: wrap;
+    padding: 1rem;
+    text-align: right;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    flex:1;
+}
+
+button{
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.231);
+    transition: transform 0.1s ease;
+    background-color: rgb(198, 195, 195);
+}
+
+#zero{
+    grid-column: span 2;
+}
+
+button:active{
+    transform: scale(1.1);
+}
+
+.input-result{
+    color: white;
+}
+
+/* Already exists */
+.btn-disabled {
+    pointer-events: none;
+    opacity: 0.4;
+    cursor: not-allowed; /* 🚫 red circle with cross */
+}
+
+
+/* valid string operators */
+.string-op {
+    cursor: pointer;
+}
+
+
+#modeBtn{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+    margin: 30px;
+}
